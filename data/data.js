@@ -1,6 +1,6 @@
 window.SERIES_DATA = {
   "sample": false,
-  "generatedAt": "2026-12-04 07:46:27",
+  "generatedAt": "2026-12-04 20:59:50",
   "works": [
     {
       "name": "멸귀수도전",
